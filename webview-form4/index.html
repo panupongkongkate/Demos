@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Form4: Two-way</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Form4 HTML</h1>
+    <p class="muted">Send to C# and receive from C#</p>
+
+    <section class="block">
+      <div class="row">
+        <input id="toHost" type="text" placeholder="Type a message" />
+        <button id="sendToHost">Send to C#</button>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>Received from C#</h2>
+      <pre id="fromHost" class="panel">(waiting...)</pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

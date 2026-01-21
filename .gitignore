@@ -1,0 +1,28 @@
+﻿# Build artifacts
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider/Resharper
+.idea/
+_ReSharper*/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local config
+*.local
+
+# Test results
+TestResults/
+
+# Publish outputs
+publish/
